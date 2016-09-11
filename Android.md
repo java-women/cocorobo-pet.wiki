@@ -4,4 +4,4 @@
 
 
 ## 感情表現（目玉）
-ココロボ（Java）側からJSON形式の感情を取得
+[[CocoroboControler]]からJSON形式の感情を取得
