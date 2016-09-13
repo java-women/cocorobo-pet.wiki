@@ -13,3 +13,6 @@
 |えりこ|まーや|
 |みほ|あや|
 |あや|みほ|
+
+## 作業ざっくり分担
+https://github.com/java-women/cocorobo-pet/issues/1
