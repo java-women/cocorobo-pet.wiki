@@ -1,4 +1,4 @@
-# COCOROBO APIをスマホから使う
+# 1. COCOROBO APIをスマホから使う
 ## 利用できるAPIの種類
 - 利用認証API
 - 音声発話API
@@ -37,7 +37,7 @@ public CocoroboApi(Context ctx) {
 
 <br />
 
-# 今回作成したAndroidアプリの機能説明
+# 2. 今回作成したAndroidアプリの機能説明
 ## 顔写真撮影
 [[CocoroboControler]]に顔写真を送信
 
