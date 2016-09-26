@@ -1,9 +1,5 @@
-# Androidの機能説明
-
-<br />
-
-## COCOROBO APIをスマホから使う
-### 利用できるAPIの種類
+# COCOROBO APIをスマホから使う
+## 利用できるAPIの種類
 - 利用認証API
 - 音声発話API
 - 本体の移動
@@ -41,6 +37,7 @@ public CocoroboApi(Context ctx) {
 
 <br />
 
+# 今回作成したAndroidアプリの機能説明
 ## 顔写真撮影
 [[CocoroboControler]]に顔写真を送信
 
@@ -70,7 +67,7 @@ public CocoroboApi(Context ctx) {
 
 <br />
 
-## 動作APIを叩く
+## 動作させる
 Androidからしか叩けないため、
 - [[CocoroboControler]]にて方向の計算
 - [[CocoroboControler]]からJSON形式の値を取得して、スマホ経由で動作APIを叩く
