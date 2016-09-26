@@ -1,5 +1,43 @@
 # Androidの機能説明
 
+## COCOROBO APIをスマホから使う
+### 利用できるAPIの種類
+- 利用認証API
+- 音声発話API
+- 本体の移動
+- データ取得
+
+※ 「本体の移動」と「データ取得」のAPIはスマホのみでしか使えません。
+
+## 最初にやること
+[SHARP CloudLabs Developper](https://developer.cloudlabs.sharp.co.jp/clabsapi-web/document/api/cocorobo/)の「2.利用手引き」を行います。
+
+## 発話音声APIを使うにあたっての注意点
+- Android 5.0以上から、HPに記載の例と内容が変わってきます。
+- IOpenApiCocoroboServiceファイルは、AndroidStudioの `File > New > AIDL > AIDL file` から作成ください。
+
+### Android 5.0未満
+[SHARP CloudLabs Developper](https://developer.cloudlabs.sharp.co.jp/clabsapi-web/document/api/cocorobo/)の「5-2.利用手引き」の3に記載されているソースをそのまま利用。
+
+### Android 5.0以上
+```java
+public CocoroboApi(Context ctx) {
+    ctx.bindService(new Intent(IOpenApiCocoroboService.class.getName()), mServiceConnection, Context.BIND_AUTO_CREATE);
+    this.ctx = ctx;
+}
+```
+から
+```java
+public CocoroboApi(Context ctx) {
+    Intent intent = new Intent(IOpenApiCocoroboService.class.getName());
+    intent.setPackage("jp.co.sharp.openapi.cocorobo");
+    ctx.bindService(intent, mServiceConnection, Context.BIND_AUTO_CREATE);
+    this.ctx = ctx;
+}
+```
+に書き換える必要があります。
+
+
 ## 顔写真撮影
 [[CocoroboControler]]に顔写真を送信
 
@@ -9,6 +47,7 @@
 2. 取得した値によって目玉の画像を出し分けて表示する
 
 ### 目玉の種類
+- normal: 普通の顔
 - mattee: 待って〜！って顔
 - shoboon: 置いてかれた、しょぼーん
 - waai: 喜び
@@ -23,3 +62,8 @@
     "feel": "waai"
 }
 ```
+
+## 動作APIを叩く
+Androidからしか叩けないため、
+- [[CocoroboControler]]にて方向の計算
+- [[CocoroboControler]]からJSON形式の値を取得して、スマホ経由で動作APIを叩く
