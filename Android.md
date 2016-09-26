@@ -1,5 +1,5 @@
 # 1. COCOROBO APIをスマホから使う
-## 利用できるAPIの種類
+## 1-1. 利用できるAPIの種類
 - 利用認証API
 - 音声発話API
 - 本体の移動
@@ -7,10 +7,10 @@
 
 ※ 「本体の移動」と「データ取得」のAPIはスマホのみでしか使えません。
 
-## 最初にやること
+## 1-2. 最初にやること
 [SHARP CloudLabs Developper](https://developer.cloudlabs.sharp.co.jp/clabsapi-web/document/api/cocorobo/)の「2.利用手引き」を行います。
 
-## 発話音声APIを使うにあたっての注意点
+## 1-3. 発話音声APIを使うにあたっての注意点
 - Android 5.0以上から、HPに記載の例と内容が変わってきます。
 - IOpenApiCocoroboServiceファイルは、AndroidStudioの `File > New > AIDL > AIDL file` から作成ください。
 
@@ -38,12 +38,12 @@ public CocoroboApi(Context ctx) {
 <br />
 
 # 2. 今回作成したAndroidアプリの機能説明
-## 顔写真撮影
+## 2-1. 顔写真撮影
 [[CocoroboControler]]に顔写真を送信
 
 <br />
 
-## 感情表現（目玉）
+## 2-2. 感情表現（目玉）
 ### 機能
 1. [[CocoroboControler]]からJSON形式でココロボの感情（目玉の種類）を取得する
 2. 取得した値によって目玉の画像を出し分けて表示する
@@ -67,7 +67,7 @@ public CocoroboApi(Context ctx) {
 
 <br />
 
-## 動作させる
+## 2-3. 動作させる
 Androidからしか叩けないため、
 - [[CocoroboControler]]にて方向の計算
 - [[CocoroboControler]]からJSON形式の値を取得して、スマホ経由で動作APIを叩く
