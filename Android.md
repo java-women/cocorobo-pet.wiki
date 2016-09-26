@@ -7,8 +7,12 @@
 
 ※ 「本体の移動」と「データ取得」のAPIはスマホのみでしか使えません。
 
+<br />
+
 ## 1-2. 最初にやること
 [SHARP CloudLabs Developper](https://developer.cloudlabs.sharp.co.jp/clabsapi-web/document/api/cocorobo/)の「2.利用手引き」を行います。
+
+<br />
 
 ## 1-3. 発話音声APIを使うにあたっての注意点
 - Android 5.0以上から、HPに記載の例と内容が変わってきます。
