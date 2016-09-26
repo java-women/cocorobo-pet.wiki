@@ -1,5 +1,7 @@
 # Androidの機能説明
 
+<br />
+
 ## COCOROBO APIをスマホから使う
 ### 利用できるAPIの種類
 - 利用認証API
@@ -37,9 +39,12 @@ public CocoroboApi(Context ctx) {
 ```
 に書き換える必要があります。
 
+<br />
 
 ## 顔写真撮影
 [[CocoroboControler]]に顔写真を送信
+
+<br />
 
 ## 感情表現（目玉）
 ### 機能
@@ -62,6 +67,8 @@ public CocoroboApi(Context ctx) {
     "feel": "waai"
 }
 ```
+
+<br />
 
 ## 動作APIを叩く
 Androidからしか叩けないため、
