@@ -1,11 +1,11 @@
-# 1. COCOROBO APIをスマホから使う
+# 1. COCOROBO APIをAndroidから使う
 ## 1-1. 利用できるAPIの種類
 - 利用認証API
 - 音声発話API
 - 本体の移動
 - データ取得
 
-**※ 「本体の移動」と「データ取得」のAPIはスマホのみでしか使えません。**
+**※ 「本体の移動」と「データ取得」のAPIはAndroidのみでしか使えません。**
 
 <br />
 
@@ -72,6 +72,6 @@ public CocoroboApi(Context ctx) {
 <br />
 
 ## 2-3. 動作させる
-Androidからしか叩けないため、
+本体の移動のAPIはAndroidからしか叩けないため、
 - [[CocoroboControler]]にて方向の計算
-- [[CocoroboControler]]からJSON形式の値を取得して、スマホ経由で動作APIを叩く
+- [[CocoroboControler]]からJSON形式の値を取得して、Android経由で動作APIを叩く
